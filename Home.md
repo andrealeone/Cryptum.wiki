@@ -54,7 +54,7 @@ var key512bits1000iterations = Cryptum.PBKDF2("secret_passphrase", salt, {keySiz
 
 _Notes_:<br>
 — AES-128, AES-192 and AES-256 are supported. The variant will be picked by the size of the key passed in. If a passphrase is used, then it will be generated a 256-bit key.<br>
-— DES is a previously dominant algorithm for encryption, and was published as an official Federal Information Processing Standard (FIPS). DES is now considered to be insecure due to the small key size: TripleDES applies DES three times to each block to increase the key size. The algorithm is believed to be secure in this form.
+— DES is a previously dominant algorithm for encryption, and was published as an official Federal Information Processing Standard (FIPS). DES is now considered to be insecure due to the small key size: TripleDES applies DES three times to each block to increase the key size. The algorithm is believed to be secure in this form.<br>
 — RC4 is a widely-used stream cipher, used in popular protocols such as SSL and WEP. The algorithm's history does not inspire confidence in its security: it was discovered that the first few bytes of keystream are strongly non-random and leak information about the key. For this reason the initial portion of the keystream has to be discarded. The so-modified algorithm is traditionally called RC4-drop. By default, 192 words (768 bytes) are dropped, but is possible to configure the algorithm to drop any number of words.
 
 ### Custom Key and IV
